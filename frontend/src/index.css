@@ -1,0 +1,110 @@
+:root{
+  --bg:#0f1724;
+  --panel:#0b1220;
+  --accent:#7c3aed;
+  --muted:#94a3b8;
+  --card:#0b1220;
+  --white:#e6eef8;
+}
+
+html,body,#root{
+  height:100%;
+  margin:0;
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #071027 0%, #071730 100%);
+  color:var(--white);
+}
+
+.app {
+  height:100vh;
+  display:flex;
+  gap:12px;
+}
+
+.sidebar {
+  width:220px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-right:1px solid rgba(255,255,255,0.03);
+  padding:12px;
+  box-sizing:border-box;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.toolbarTitle {
+  font-weight:600;
+  color:var(--white);
+  font-size:14px;
+  margin-bottom:6px;
+}
+
+.nodeButton {
+  background:transparent;
+  border:1px dashed rgba(255,255,255,0.06);
+  padding:8px;
+  color:var(--white);
+  border-radius:8px;
+  cursor:grab;
+  user-select:none;
+}
+
+.nodeButton:active { cursor:grabbing }
+
+.controls {
+  display:flex;
+  gap:8px;
+  margin-top:auto;
+}
+
+.btn {
+  background:var(--accent);
+  border:none;
+  color:white;
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.canvas {
+  flex:1;
+  position:relative;
+}
+
+.header {
+  display:flex;
+  gap:12px;
+  align-items:center;
+  margin-bottom:8px;
+}
+
+.info {
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* Better node button styling */
+.nodeButton.compactButton {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(124, 58, 237, 0.4); /* accent border */
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: grab;
+  user-select: none;
+  transition: 0.2s ease;
+}
+
+/* Hover effect */
+.nodeButton.compactButton:hover {
+  background: rgba(124, 58, 237, 0.15);
+  border-color: var(--accent);
+}
+
+/* Inside text of draggable node */
+.nodeButton.compactButton * {
+  color: var(--muted); /* softer text */
+  font-size: 12px;
+  font-weight: 500;
+}
+
